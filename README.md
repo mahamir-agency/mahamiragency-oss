@@ -17,6 +17,18 @@ We design and build websites, online stores, and mobile apps. We use SEO, analyt
 | **MahaLogin** | WordPress account access and customer profile management. |
 | **Mahamir Agent** | Skill-based project planning, acceptance checks, and versioned handoffs. |
 
+## Open source
+
+The useful, non-client parts of our tooling are published under the Apache License 2.0:
+
+| Repository | Focus |
+| --- | --- |
+| [MahaKey](https://github.com/mahamir-agency/MahaKey) | Offline Persian/English voice typing — Android keyboard + Windows dictation widget |
+| [Mahamir Publisher Core](https://github.com/mahamir-agency/MahamirPublisherCore) | Local SQLite job queue with retries, scheduling and revision tracking |
+| [Mahamir Power](https://github.com/mahamir-agency/MahamirPower) | Offline Windows battery reminders with tray controls |
+
+Start from our [profile page](https://github.com/mahamir-agency) for downloads and guides in English and Persian.
+
 ## Contact
 
 [Website](https://mahamir.com) · [LinkedIn](https://www.linkedin.com/company/mahamir) · [Instagram](https://www.instagram.com/mahamiragency) · [Email](mailto:mahamiragency@gmail.com)
