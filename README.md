@@ -25,10 +25,11 @@ The reusable, non-client parts of our tooling are published as open source. Code
 | --- | --- | --- |
 | [MahaKey](https://github.com/mahamir-agency/MahaKey) | Offline Persian/English voice typing — Android keyboard + Windows dictation widget | Apache-2.0 |
 | [Mahamir Translate](https://github.com/mahamir-agency/MahamirTranslate) | Automatic Persian → English translation for WordPress, Elementor and WooCommerce-ready sites — segment reuse, review workflow, SEO and `/en/` routing | GPL-2.0-or-later |
+| [MahaLogin](https://github.com/mahamir-agency/MahaLogin) | Persian login and sign-up for WordPress — email verification, Google sign-in, Kavenegar SMS codes and password recovery | GPL-2.0-or-later |
 | [Mahamir Publisher Core](https://github.com/mahamir-agency/MahamirPublisherCore) | Local SQLite job queue with retries, scheduling and revision tracking | Apache-2.0 |
 | [Mahamir Power](https://github.com/mahamir-agency/MahamirPower) | Offline Windows battery reminders with tray controls | Apache-2.0 |
 
-Start from our [profile page](https://github.com/mahamir-agency) for downloads and guides in English and Persian.
+Start from our [profile page](https://github.com/mahamir-agency) for downloads and guides in English and Persian. Licensing, font, brand-asset and release-signature rules are in the [assets policy](https://github.com/mahamir-agency/.github/blob/main/ASSETS.md).
 
 ## فارسی
 
@@ -36,6 +37,7 @@ Start from our [profile page](https://github.com/mahamir-agency) for downloads a
 
 - **مهاکی (MahaKey):** تایپ صوتی آفلاین فارسی و انگلیسی برای اندروید و ویندوز — مجوز Apache-2.0
 - **مهامیر ترجمه (Mahamir Translate):** ترجمهٔ خودکار فارسی ← انگلیسی وردپرس و المنتور با مسیر `/en/` — مجوز GPL-2.0-or-later
+- **مهالاگین (MahaLogin):** ورود و ثبت‌نام فارسی وردپرس با تأیید ایمیل، گوگل، کد پیامکی کاوه‌نگار و بازیابی رمز — مجوز GPL-2.0-or-later
 - **هستهٔ انتشار مهامیر:** صف کار محلی SQLite برای انتشار — مجوز Apache-2.0
 - **مهامیر پاور:** یادآور باتری آفلاین ویندوز — مجوز Apache-2.0
 
